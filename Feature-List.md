@@ -9,11 +9,11 @@ A Quora Clone, called DIYDuck is a website for users to ask questions about DIY 
 
 2. Hosting on Heroku
 
-Questions
-Answers
-comments on answers
-Search Questions
-Upvotes
+* Questions
+* Answers
+* comments on answers
+* Search Questions
+* Upvotes
 
-Bonus: order questions by popularity
-Bonus: Topics/Tags
+* Bonus: order questions by popularity
+* Bonus: Topics/Tags
