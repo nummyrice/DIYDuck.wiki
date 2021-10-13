@@ -3,9 +3,9 @@
 ## Sign-Up
 As a user unregistered or unauthorized I want to be able to create an account via a sign-up form
   * When I'm on the /signup page 
-    I would like to have a clean, easily readable form to enter username, email, password, confirm password and a submit button
-    I would like the website to log me in upon successful submission of the form
-    because I want to access the websites question/answer database
+    * I would like to have a clean, easily readable form to enter username, email, password, confirm password and a submit button
+    * I would like the website to log me in upon successful submission of the form
+      because I want to access the websites question/answer database
 
 ## Log-in
 As a registered user I want to be able to login via the log-in form
