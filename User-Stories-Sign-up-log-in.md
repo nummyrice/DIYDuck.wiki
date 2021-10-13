@@ -30,39 +30,41 @@
 
 
 
-Create Questions
-•	As a logged in user, I want to be able to post a new Question
-o	When I'm on the /new-question page:
-	I can write and submit a new Question.
-	So that I can get answers on how to do my project. 
-Create Answers
-•	As a logged in user, I want to be able to post Answers for an existing question.
-o	When I'm on the /new-answer page:
-	I can write and submit a new Answer.
-	So that I can give answers to other user’s questions. 
-Viewing Questions and Answers
-•	As a logged in or logged out user, I want to be able to view a selection of the most recent Questions and Answers.
-o	When I'm on the / page:
-	I can view the ten most recently posted Questions and Answers.
-	So that I can read and comment or even post a new answer.
-•	As a logged in or logged out user, I want to be able to view a specific Question and its associated Answers, Comments and Likes.
-o	When I'm on the /questions/:id page:
-	I can view the content of the Question, as well as the associated Answers, Comments and Likes.
-	So that I can read and add my own answers/comments/likes.
-Updating Questions and Answers
-•	As a logged in user, I want to be able to edit my Questions/Answers by clicking an Edit button associated with the Question/Answer.
-o	When I'm on the /, /questions/:id, or /users/:id/ pages:
-	I can click "Edit" to make permanent changes to Questions/Answers I have posted.
-	So that I can fix any errors I made when posting my questions.
+1)Create Questions
+* 	As a logged in user, I want to be able to post a new Question
+* 	When I'm on the /new-question page:
+* 	I can write and submit a new Question.
+* 	So that I can get answers on how to do my project. 
+2)Create Answers
+* 	As a logged in user, I want to be able to post Answers for an existing question.
+* 	When I'm on the /new-answer page:
+* 	I can write and submit a new Answer.
+* 	So that I can give answers to other user’s questions. 
+3) Viewing Questions and Answers
+* 	As a logged in or logged out user, I want to be able to view a selection of the most recent Questions and Answers.
+* 	When I'm on the / page:
+* 	I can view the ten most recently posted Questions and Answers.
+* 	So that I can read and comment or even post a new answer.
+* 	As a logged in or logged out user, I want to be able to view a specific Question and its associated Answers, Comments and Likes.
+* 	When I'm on the /questions/:id page:
+* 	I can view the content of the Question, as well as the associated Answers, Comments and Likes.
+* 	So that I can read and add my own answers/comments/likes.
 
-Deleting Questions and Answers
-•	As a logged in user, I want to be able to delete my questions and answers by clicking a Delete button associated with the questions and answers.
-o	When I'm on the /, /questions/:id, or /users/:id/ pages:
-	I can click "Delete" to permanently delete a Question or Answer I have posted.
-	So that when I realize I shouldn't have publicly asked or said something, I can easily remove it.
-Search for a Question
-•	As a logged in or logged out user, I want to be able to Search my questions by using the search feature.
-o	When I'm on the /, /questions/:id, or /users/:id/ pages:
-	I can click in the search field, type and submit my question.
-	So that when I can easily read the popular answers. 
+4)Updating Questions and Answers
+* 	As a logged in user, I want to be able to edit my Questions/Answers by clicking an Edit button associated with the Question/Answer.
+* 	When I'm on the /, /questions/:id, or /users/:id/ pages:
+* 	I can click "Edit" to make permanent changes to Questions/Answers I have posted.
+* 	So that I can fix any errors I made when posting my questions.
+
+5)Deleting Questions and Answers
+* 	As a logged in user, I want to be able to delete my questions and answers by clicking a Delete button associated with the questions and answers.
+* 	When I'm on the /, /questions/:id, or /users/:id/ pages:
+* 	I can click "Delete" to permanently delete a Question or Answer I have posted.
+* 	So that when I realize I shouldn't have publicly asked or said something, I can easily remove it.
+
+6)Search for a Question
+* 	As a logged in or logged out user, I want to be able to Search my questions by using the search feature.
+* 	When I'm on the /, /questions/:id, or /users/:id/ pages:
+* 	I can click in the search field, type and submit my question.
+* 	So that when I can easily read the popular answers. 
 
