@@ -1,8 +1,8 @@
 # DIYDuck
 
 ## Sign-Up
-As a user unregistered or unauthorized I want to be able to create an account via a sign-up form
-  * When I'm on the /signup page 
+As an user unregistered or unauthorized I want to be able to create an account via a sign-up form
+  * When I'm on the `/signup` page 
     * I would like to have a clean, easily readable form to enter username, email, password, confirm password and a submit button
     * I would like the website to log me in upon successful submission of the form
       because I want to access the websites question/answer database
@@ -32,13 +32,13 @@ As a logged in user, I want to log out via an easy to find log out button on the
 
 ##Create Questions
 As a logged in user, I want to be able to post a new Question
-* When I'm on the /new-question page:
+* When I'm on the /questions/new page:
   * I can write and submit a new Question.
   * So that I can get answers on how to do my project. 
 
 ## Create Answers
 As a logged in user, I want to be able to post Answers for an existing question.
-* When I'm on the /new-answer page:
+* When I'm on the /questions/:id page:
   * I can write and submit a new Answer.
   * So that I can give answers to other user’s questions. 
 
@@ -48,27 +48,29 @@ As a logged in or logged out user, I want to be able to view a selection of the 
   * I can view the ten most recently posted Questions and Answers.
   * So that I can read and comment or even post a new answer.
 
-As a logged in or logged out user, I want to be able to view a specific Question and its associated Answers, Comments and Likes.
+As a logged in or logged out user, I want to be able to view all questions and answers by User name.
+* When I'm on the /user/:id page 
+  * I can view all the questions and answers by a specific User.
 
+As a logged in or logged out user, I want to be able to view a specific Question and its associated Answers, Comments and Likes.
 * When I'm on the /questions/:id page:
   * I can view the content of the Question, as well as the associated Answers, Comments and Likes.
   * So that I can read and add my own answers/comments/likes.
 
 ## Updating Questions and Answers
 As a logged in user, I want to be able to edit my Questions/Answers by clicking an Edit button associated with the Question/Answer.
-  * When I'm on the /, /questions/:id, or /users/:id/ pages:
+  * When I'm on the /questions/:id pages:
     * I can click "Edit" to make permanent changes to Questions/Answers I have posted.
-    * So that I can fix any errors I made when posting my questions.
+    * So that I can easily update.
 
 ## Deleting Questions and Answers
 As a logged in user, I want to be able to delete my questions and answers by clicking a Delete button associated with the questions and answers.
-* When I'm on the /, /questions/:id, or /users/:id/ pages:
+* When I'm on the /questions/:id page:
   * I can click "Delete" to permanently delete a Question or Answer I have posted.
-  * So that when I realize I shouldn't have publicly asked or said something, I can easily remove it.
+  * So that I have an option to easily remove it.
 
 ## Search for a Question
 As a logged in or logged out user, I want to be able to Search my questions by using the search feature.
-* When I'm on the /, /questions/:id, or /users/:id/ pages:
-  * I can click in the search field, type and submit my question.
-  * So that when I can easily read the popular answers. 
-
+* When I'm on any page the search functionality will be visible in the top nav bar.  
+  * I can click in the search field, type and submit my "search text" will be redirected to /search?q=search%20text page .
+  * So that I can easily read the popular answers. 
