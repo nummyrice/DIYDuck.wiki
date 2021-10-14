@@ -30,7 +30,7 @@ As a logged in user, I want to log out via an easy to find log out button on the
   * I can log out of my account and be redirected to `/` page displaying recent questions and answers.
   * So that I can easily log out to keep my information secure.
 
-##Create Questions
+## Create Questions
 As a logged in user, I want to be able to post a new Question
 * When I'm on the `/questions/new` page:
   * I can write and submit a new Question.
