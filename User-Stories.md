@@ -6,17 +6,18 @@ As an user unregistered or unauthorized I want to be able to create an account v
     * I would like to have a clean, easily readable form to enter username, email, password, confirm password and a submit button
     * I would like the website to log me in upon successful submission of the form
       because I want to access the websites question/answer database
+  * When I enter invalid data on the sign-up form:
+    * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
+    * So that I can try again without needing to refill forms I entered valid data into.
 
 ## Log-in
 As a registered user I want to be able to login via the log-in page
 * When on the `/login` page, I would like to be able to enter my email or username and password
   * I would like to be logged into my person account upon successful completion of the login form
     because I want to access the website question/answer database and my personal account
-
-## Unregistered Users - (check if required)
-As an unregistered user I want to be able to view most popular questions/answer
-* When I reach the login page I want to be able to see most popular questions, search for questions, and view questions/answers/comments
-  * I will have the option to login or sign-up in a convenient, noticeable location on the page
+* When I enter invalid data on the log-up form:
+  * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
+  * So that I can try again without needing to refill forms I entered valid data into.
 
 ## Demo User
 As an unregistered and unauthorized user, I would like an easy to find and clear button on both the `/signup` and `/login` pages to allow me *to visit the site as a guest without signing up or logging in.
