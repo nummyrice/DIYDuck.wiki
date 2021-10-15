@@ -1,3 +1,5 @@
 to be created
 ***
-| Column Name | Data Type | Details |
+| User        | Data Type | Details    |
+|-------------|-----------|------------|
+| ID          | integer   | PK Not Null|
