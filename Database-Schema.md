@@ -6,3 +6,4 @@ to be created
 | Name        | string    | not null   |
 | email       | string    | not null   |
 | password    | string    | not null   |
+| biography   | text      |            |
