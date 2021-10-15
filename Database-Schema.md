@@ -7,7 +7,7 @@ to be created
 | ID          | integer   | PK Not Null|
 | Name        | string    | not null   |
 | email       | string    | not null, unique   |
-| password    | string    | not null   |
+| password    | string    | not null, hashed|
 | biography   | text      |            |
 | profile photo | image   |            |
 | profession  | string    | not null   |
