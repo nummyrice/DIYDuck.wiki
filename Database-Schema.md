@@ -18,7 +18,7 @@ to be created
 |-------------|-----------|------------|
 | ID          | integer   | PK Not Null|
 | Question    | text      | not null   |
-| answerId    | integer   | not null FK  |
+| answerId    | integer   | FK  |
 | userId      | integer| not null FK  |
 | categoryID  | integer| not null FK
 
