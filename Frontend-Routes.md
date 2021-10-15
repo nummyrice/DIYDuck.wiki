@@ -25,14 +25,14 @@ This page displays individual Answers for the questions with associated Comments
 * GET /questions/:id
 * DELETE /questions/:id
 * PUT /questions/:id
-* POST /question/:id/answer
-* DELETE /question/:id/answer/:id
-* PUT /question/:id/answer/:id
-* POST /question/:id/answer/:id/comment
-* DELETE /question/:id/answer/:id/comment/id
-* PUT /question/:id/answer/:id/comment/id
-* POST /question/:id/answer/:id/like
-* DELETE /question/:id/answer/:id/like
+* POST /answer/:questionid
+* PUT /answer/:id
+* DELETE /answer/:id
+* POST /comment/:answerid
+* DELETE /comment/id
+* PUT /comment/id
+* POST /answer/:id/like
+* DELETE /answer/:id/like
 
 
 ## `/search`
