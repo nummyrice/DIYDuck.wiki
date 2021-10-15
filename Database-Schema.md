@@ -12,6 +12,9 @@ to be created
 | profile photo | string |            |
 | profession  | string    | |
 
+- questionId references question table
+- answerId references answer table
+
 **QUESTIONS**
 
 | Questions   | Data Type | Details    |
