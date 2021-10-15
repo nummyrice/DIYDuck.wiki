@@ -7,3 +7,10 @@ to be created
 | email       | string    | not null   |
 | password    | string    | not null   |
 | biography   | text      |            |
+
+| Questions   | Data Type | Details    |
+|-------------|-----------|------------|
+| ID          | integer   | PK Not Null|
+| Question    | text      | not null   |
+| answerId    | integer   | not null FK  |
+| userId      | integer| not null   |
