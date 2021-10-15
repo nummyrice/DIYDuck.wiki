@@ -9,7 +9,7 @@ to be created
 | email       | string    | not null, unique   |
 | hashed password    | string    | not null|
 | biography   | text      |            |
-| profile photo | image   |            |
+| profile photo | string |            |
 | profession  | string    | |
 
 **QUESTIONS**
@@ -17,13 +17,13 @@ to be created
 | Questions   | Data Type | Details    |
 |-------------|-----------|------------|
 | ID          | integer   | PK Not Null|
-| Question    | text      | not null   |
-| answerId    | integer   | FK  |
+| title       | string    | not null
+| content     | text      | not null   |
 | userId      | integer| not null FK  |
 | categoryID  | integer| not null FK
 
 - userId references users table
-- answerId references answers table
+- questionId references answers table
 
 **ANSWERS**
 
