@@ -14,3 +14,10 @@ to be created
 | Question    | text      | not null   |
 | answerId    | integer   | not null FK  |
 | userId      | integer| not null   |
+
+| Answers     | Data Type | Details    |
+|-------------|-----------|------------|
+| ID          | integer   | PK Not Null|
+| answer      | text      | not null   |
+| questionID  | integer   | not null FK  |
+| userId      | integer   | not null FK   |
