@@ -60,13 +60,13 @@ As a logged in or logged out user, I want to be able to view a specific Question
 
 ## Updating Questions and Answers
 As a logged in user, I want to be able to edit my Questions/Answers by clicking an Edit button associated with the Question/Answer.
-  * When I'm on the `/questions/:id/user` pages:
+  * When I'm on the `/questions/:id` pages:
     * I can click "Edit" to make permanent changes to Questions/Answers I have posted.
     * So that I can easily update.
 
 ## Deleting Questions and Answers
 As a logged in user, I want to be able to delete my questions and answers by clicking a Delete button associated with the questions and answers.
-* When I'm on the `/questions/:id/user` page:
+* When I'm on the `/questions/:id` page:
   * I can click "Delete" to permanently delete a Question or Answer I have posted.
   * So that I have an option to easily remove it.
 
