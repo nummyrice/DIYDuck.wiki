@@ -10,7 +10,7 @@ to be created
 | hashed password    | string    | not null|
 | biography   | text      |            |
 | profile photo | image   |            |
-| profession  | string    | not null   |
+| profession  | string    | |
 
 **QUESTIONS**
 
