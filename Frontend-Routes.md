@@ -16,7 +16,7 @@ Logged in users can post a Question on this page.
 * GET /
 * POST /questions/new
 
-## `/user/:id`
+## `/users/:id`
 This page displays content related to a specific user. Like biography and most recent Questions and Answers submitted them. 
 * GET /user/:id
 
