@@ -44,7 +44,7 @@ to be created
 | Category    | Data Type | Details    |
 |-------------|-----------|------------|
 | ID          | integer   | PK Not Null|
-| category    | string    | not null   |
+| name    | string    | not null   |
 | questionId  | integer   | not null FK  |
 
 - questionId references question table
