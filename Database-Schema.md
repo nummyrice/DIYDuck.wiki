@@ -45,7 +45,7 @@ to be created
 |-------------|-----------|------------|
 | ID          | integer   | PK Not Null|
 | name    | string    | not null   |
-| questionId  | integer   | not null FK  |
+
 
 - questionId references question table
 
