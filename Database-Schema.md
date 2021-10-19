@@ -21,7 +21,7 @@ to be created
 |-------------|-----------|------------|
 | ID          | integer   | PK Not Null|
 | title       | string    | not null
-| content     | text      | not null   |
+| content     | text(2000)      | not null   |
 | userId      | integer| not null FK  |
 | categoryID  | integer| not null FK
 
