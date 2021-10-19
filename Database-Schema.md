@@ -54,7 +54,7 @@ to be created
 | Comments    | Data Type | Details    |
 |-------------|-----------|------------|
 | ID          | integer   | PK Not Null|
-| comment     | text      | not null   |
+| comment     | text(1500)      | not null   |
 | answerId    | integer   | not null FK  |
 | userId      | integer   | not null FK   |
 
