@@ -5,8 +5,8 @@ to be created
 | Users       | Data Type | Details    |
 |-------------|-----------|------------|
 | ID          | integer   | PK Not Null|
-| Name        | string    | not null   |
-| email       | string    | not null, unique   |
+| Name        | string(50)    | not null   |
+| email       | string(255)    | not null, unique   |
 | hashed password    | string    | not null|
 | biography   | text      |            |
 | profile photo | string |            |
