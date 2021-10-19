@@ -33,7 +33,7 @@ to be created
 | Answers     | Data Type | Details    |
 |-------------|-----------|------------|
 | ID          | integer   | PK Not Null|
-| answer      | text      | not null   |
+| answer      | text(2000)      | not null   |
 | questionId  | integer   | not null FK  |
 | userId      | integer   | not null FK   |
 
