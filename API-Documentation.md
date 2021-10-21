@@ -17,3 +17,7 @@ A logged in user may edit/delete one of their own Answers without causing a refr
 A logged in user may like or delete one of their likes without causing a refresh/redirect.
 * POST /answer/:id/like
 * DELETE /answer/:id/like
+
+## Categories/Tags
+A user can select a category to get all questions with that specific category tag
+* GET /category/:id
