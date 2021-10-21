@@ -6,7 +6,7 @@ A Quora Clone, called DIYDuck is a website for users to ask questions about DIY 
  * Users can sign up, log in, and log out.
  * Users can use a demo log in to try the site.
  * Users can't use certain features without logging in (like ask a question or answer).
- * Logged in users are directed to their profile page which displays their questions, answers and comments.
+ * Logged in users are directed to the home page displaying their name and profile picture on the right
  * Logged out users are directed to a page displaying several recent questions and answers.
 
 ## 2. Hosting on Heroku
