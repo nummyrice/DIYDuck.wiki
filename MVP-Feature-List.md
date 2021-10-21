@@ -29,10 +29,14 @@ A Quora Clone, called DIYDuck is a website for users to ask questions about DIY 
 ## 6. Search Questions
  * All users can search for a question 
 
-## 7. Likes 
+## 7. Categories/Tags
+* All users can filter questions based on their category
+* All users can add a category to the questions they post
+
+## 8. Likes 
  * Logged in users can like/Unlike an answer. 
 
-## 8. Production README
+## 9. Production README
  * Brief explanation of what the app is and does.
  * How to start development environment
  * Technologies used
@@ -42,7 +46,6 @@ A Quora Clone, called DIYDuck is a website for users to ask questions about DIY 
  * Discussion of both challenges faced and the way the team solved them
  * Code snippets to highlight the best code
 
-## 9. Bonus: 
+## 10. Bonus: 
  * Order answers by popularity on search results
- * Create Topics/Tags for questions
  * All users can filter search results by tags/topics
