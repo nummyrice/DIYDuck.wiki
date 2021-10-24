@@ -24,7 +24,7 @@ This page displays content related to a specific user. Like biography and most r
 This page displays individual Answers for the questions with associated Comments and Likes. This page also displays a box in which a logged in user can post a new Answer, as well as a navigation bar with search, login/signup or logout buttons. If the logged in user owns the question/answer/comment, this page displays an update and delete button. 
 * GET /questions/:id
 * DELETE /questions/:id
-* PUT /questions/:id
+* Post /questions/:id/edit
 * POST /answer/:questionid
 * PUT /answer/:id
 * DELETE /answer/:id
