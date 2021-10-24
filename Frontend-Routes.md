@@ -30,7 +30,7 @@ This page displays individual Answers for the questions with associated Comments
 * DELETE /answer/:id
 * POST /comment/:answerid
 * DELETE /comment/id
-* PUT /comment/id
+* POST /comment/id/edit
 * POST /answer/:id/like
 * DELETE /answer/:id/like
 
