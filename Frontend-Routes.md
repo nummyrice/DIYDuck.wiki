@@ -26,7 +26,7 @@ This page displays individual Answers for the questions with associated Comments
 * DELETE /questions/:id
 * POST /questions/:id/edit
 * POST /answer/:questionid
-* PUT /answer/:id
+* POST /answer/:id/edit
 * DELETE /answer/:id
 * POST /comment/:answerid
 * DELETE /comment/id
