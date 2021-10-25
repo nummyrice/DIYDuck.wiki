@@ -10,7 +10,6 @@ A logged in user may edit/delete one of their own Comments without causing a ref
 ## Answers
 A logged in user may edit/delete one of their own Answers without causing a refresh/redirect.
 * POST /answer/:questionid
-* PUT /answer/:id
 * DELETE /answer/:id
 
 ## Likes
